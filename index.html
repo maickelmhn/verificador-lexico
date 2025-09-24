@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Verificador Léxico</title>
+  <style>
+    /* Estilos generales */
+    body {
+      font-family: "Segoe UI", Tahoma, sans-serif;
+      background: #f4f6f9;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 900px;
+      width: 100%;
+      padding: 20px;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 25px;
+      color: #333;
+    }
+
+    /* Tarjetas */
+    .card {
+      background: #fff;
+      border-radius: 12px;
+      padding: 20px;
+      margin-bottom: 20px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    .card h2 {
+      font-size: 20px;
+      margin-bottom: 10px;
+      color: #444;
+    }
+
+    .input-group {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .input-group input {
+      flex: 1;
+      padding: 10px;
+      font-size: 14px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+    }
+
+    .input-group button {
+      padding: 10px 15px;
+      background: #007bff;
+      border: none;
+      color: white;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 14px;
+      transition: 0.3s;
+    }
+
+    .input-group button:hover {
+      background: #0056b3;
+    }
+
+    .resultado {
+      font-weight: bold;
+      margin-top: 5px;
+      font-size: 14px;
+    }
+
+    .valido {
+      color: green;
+    }
+
+    .invalido {
+      color: red;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>🔎 Verificador Léxico</h1>
+
+    <!-- Validador de correo -->
+    <div class="card">
+      <h2>Correo institucional</h2>
+      <div class="input-group">
+        <input type="text" id="correo" placeholder="Ej: juan1@curnvirtual.edu.co">
+        <button onclick="verificarCorreo()">Verificar</button>
+      </div>
+      <div id="resultadoCorreo" class="resultado"></div>
+    </div>
+
+    <!-- Validador de hexadecimal -->
+    <div class="card">
+      <h2>Color Hexadecimal</h2>
+      <div class="input-group">
+        <input type="text" id="hex" placeholder="Ej: #1A2B3C">
+        <button onclick="verificarHex()">Verificar</button>
+      </div>
+      <div id="resultadoHex" class="resultado"></div>
+    </div>
+
+    <!-- Validador de número decimal -->
+    <div class="card">
+      <h2>Número Decimal (0,0 a 5,0)</h2>
+      <div class="input-group">
+        <input type="text" id="decimal" placeholder="Ej: 4,5">
+        <button onclick="verificarDecimal()">Verificar</button>
+      </div>
+      <div id="resultadoDecimal" class="resultado"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
